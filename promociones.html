@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- ============================================
+       METADATOS Y CONFIGURACIÓN DEL DOCUMENTO
+       ============================================ -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- TÍTULO DEL DOCUMENTO EN LA PESTAÑA -->
+  <title>Promociones - Restaurante Rústico</title>
+
+  <!-- ARCHIVO DE ESTILOS GENERAL -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- ============================================
+       ENCABEZADO Y MENÚ SUPERIOR (NAVBAR)
+       ============================================ -->
+  <header>
+    <nav class="navbar">
+
+      <!-- LOGO Y NOMBRE DEL RESTAURANTE -->
+      <div class="brand brand-logo">
+        <img src="LOGO.png" alt="Logo Restaurante Rústico" class="logo">
+        <span>Restaurante Rústico</span>
+      </div>
+
+      <!-- ENLACES DEL MENÚ SUPERIOR -->
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="promociones.html" class="active">Promociones</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+
+    </nav>
+  </header>
+
+  <!-- ============================================
+       CONTENIDO PRINCIPAL DE LA PÁGINA
+       ============================================ -->
+  <main class="container">
+
+    <!-- TÍTULO Y DESCRIPCIÓN DE PROMOCIONES -->
+    <h1>Promociones</h1>
+    <p>
+      Aprovecha nuestras ofertas especiales y disfruta del mejor sabor al mejor precio.
+    </p>
+
+    <!-- ============================================
+         PROMOCIÓN: COMBO TRADICIONAL
+         ============================================ -->
+    <section class="promo-card">
+      <h2>🍽️ Combo Tradicional</h2>
+      <p>Incluye enchiladas rústicas + bebida natural.</p>
+
+      <!-- PRECIO O DESCRIPCIÓN DE LA OFERTA -->
+      <span class="price">$149</span>
+
+      <!-- CÓDIGO DE CUPÓN -->
+      <div class="coupon">Código: RUSTICO15</div>
+    </section>
+
+    <!-- ============================================
+         PROMOCIÓN: 2X1 EN BEBIDAS
+         ============================================ -->
+    <section class="promo-card">
+      <h2>🥤 2x1 en Bebidas</h2>
+      <p>Aplica en limonadas, aguas frescas y bebidas artesanales.</p>
+
+      <span class="price">Sólo los viernes</span>
+      <div class="coupon">Código: BEBIDA2X1</div>
+    </section>
+
+    <!-- ============================================
+         PROMOCIÓN: POSTRE AL 50%
+         ============================================ -->
+    <section class="promo-card">
+      <h2>🍰 Postre al 50%</h2>
+      <p>En la compra de cualquier plato fuerte.</p>
+
+      <span class="price">Descuento automático</span>
+      <div class="coupon">Código: DULCE50</div>
+    </section>
+
+    <!-- ============================================
+         PROMOCIÓN: DESCUENTO A ESTUDIANTES
+         ============================================ -->
+    <section class="promo-card">
+      <h2>📚 Estudiantes 10% de descuento</h2>
+
+      <!-- ETIQUETA DESTACADA -->
+      <span class="tag tag-hot">Especial</span>
+
+      <p>Presenta tu credencial (día lunes).</p>
+
+      <div class="coupon">Cupón: ESTU10</div>
+    </section>
+
+    <!-- ============================================
+         PROMOCIÓN: PAQUETE DE CUMPLEAÑOS
+         ============================================ -->
+    <section class="promo-card">
+      <h2>🎉 Paquete cumpleaños</h2>
+
+      <!-- ETIQUETA DESTACADA -->
+      <span class="tag tag-hot">Especial</span>
+
+      <p>Descuento para reservas de 8+ personas.</p>
+
+      <div class="coupon">Cupón: RESERVA8</div>
+    </section>
+
+  </main>
+
+  <!-- ============================================
+       PIE DE PÁGINA
+       ============================================ -->
+  <footer>
+    <p>Todos los derechos reservados | Restaurante Rústico | Rebeca Acevedo</p>
+  </footer>
+
+</body>
+</html>

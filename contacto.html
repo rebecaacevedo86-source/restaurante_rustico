@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- ==========================================================
+       METADATOS Y CONFIGURACIÓN DEL DOCUMENTO
+       ========================================================== -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto - Restaurante Rústico</title>
+
+  <!-- Enlace al archivo de estilos -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- ==========================================================
+       ENCABEZADO Y BARRA DE NAVEGACIÓN
+       ========================================================== -->
+  <header>
+    <nav class="navbar">
+      <!-- Logo + nombre del restaurante -->
+      <div class="brand brand-logo">
+        <img src="LOGO.png" alt="Logo Restaurante Rústico" class="logo">
+        <span>Restaurante Rústico</span>
+      </div>
+
+      <!-- Menú de navegación principal -->
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="promociones.html">Promociones</a></li>
+        <li><a href="contacto.html" class="active">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ==========================================================
+       CUERPO PRINCIPAL DE LA PÁGINA
+       ========================================================== -->
+  <main class="container">
+
+    <!-- ===========================
+         TÍTULO PRINCIPAL
+         =========================== -->
+    <h1>Contacto</h1>
+    <p>Nos encantará saber de ti. Puedes comunicarte con nosotros a través del siguiente formulario o utilizando la información de contacto.</p>
+
+    <!-- ===========================
+         FORMULARIO DE CONTACTO
+         =========================== -->
+    <section class="contact-section">
+      <h2>Formulario de contacto</h2>
+
+      <!-- Formulario HTML -->
+      <form action="#" method="post" class="contact-form">
+        
+        <!-- Nombre -->
+        <label>Nombre:</label>
+        <input type="text" name="nombre" placeholder="Tu nombre" required>
+
+        <!-- Correo -->
+        <label>Correo electrónico:</label>
+        <input type="email" name="correo" placeholder="tuemail@example.com" required>
+
+        <!-- Mensaje -->
+        <label>Mensaje:</label>
+        <textarea name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+
+        <!-- Botón enviar -->
+        <button type="submit" class="btn">Enviar mensaje</button>
+      </form>
+    </section>
+
+    <!-- ===========================
+         INFORMACIÓN DE CONTACTO
+         =========================== -->
+    <section class="contact-section">
+      <h2>Información adicional</h2>
+
+      <!-- Datos del restaurante -->
+      <p><strong>Dirección:</strong> Calle Principal #123, Centro</p>
+      <p><strong>Teléfono:</strong> (555) 123 4567</p>
+      <p><strong>Correo:</strong> contacto@rustico.com</p>
+      <p><strong>Horario:</strong> Lunes a Domingo — 10:00 AM a 9:00 PM</p>
+    </section>
+
+  </main>
+
+  <!-- ==========================================================
+       PIE DE PÁGINA
+       ========================================================== -->
+  <footer>
+    <p>Todos los derechos reservados | Restaurante Rústico | Rebeca Acevedo</p>
+  </footer>
+
+</body>
+</html>

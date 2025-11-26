@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- ============================================
+       METADATOS Y CONFIGURACIÓN DEL DOCUMENTO
+       ============================================ -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- TÍTULO DEL SITIO -->
+  <title>Restaurante Rústico - Inicio</title>
+
+  <!-- ARCHIVO DE ESTILOS GENERAL -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- ============================================
+       ENCABEZADO Y MENÚ SUPERIOR (NAVBAR)
+       ============================================ -->
+  <header>
+    <nav class="navbar">
+
+      <!-- LOGO Y NOMBRE DEL RESTAURANTE -->
+      <div class="brand brand-logo">
+        <img src="LOGO.png" alt="Logo Restaurante Rústico" class="logo">
+        <span>RESTAURANTE RÚSTICO</span>
+      </div>
+
+      <!-- ENLACES DE NAVEGACIÓN -->
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="promociones.html">Promociones</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+
+    </nav>
+  </header>
+
+  <!-- ============================================
+       CONTENIDO PRINCIPAL DEL SITIO
+       ============================================ -->
+  <main class="container">
+
+    <!-- ============================================
+         SECCIÓN HERO (IMAGEN PRINCIPAL CON TEXTO)
+         ============================================ -->
+    <section class="hero"
+      style="
+        background:url('Principal.png') center/cover no-repeat;
+        padding:80px 20px;
+        border-radius:var(--radius);
+        box-shadow:0 6px 20px rgba(0,0,0,0.25);
+        color:#ffe8c6;
+        text-shadow:0 2px 6px rgba(0,0,0,0.7);
+      ">
+
+      <h1 style="font-size:42px; margin-bottom:10px;">Bienvenido a Restaurante Rústico</h1>
+
+      <p style="max-width:650px; margin:auto; font-size:18px;">
+        Sabores tradicionales con un toque moderno. Elaboramos cada platillo con ingredientes frescos,
+        seleccionados diariamente para ofrecer una experiencia auténtica y memorable.
+      </p>
+
+      <!-- BOTÓN DE ACCESO AL MENÚ -->
+      <a class="btn" href="menu.html" style="margin-top:18px; font-size:18px; padding:12px 20px;">
+        Ver Menú
+      </a>
+    </section>
+
+    <!-- ============================================
+         SECCIÓN DE PLATILLOS DESTACADOS
+         ============================================ -->
+    <section class="destacados" style="margin-top:40px;">
+      <h2>Platillos Destacados</h2>
+
+      <div class="menu-grid">
+
+        <!-- PLATILLO 1 -->
+        <div class="menu-item">
+          <img src="Arrachera.png" alt="Platillo destacado 1" />
+          <h3>Tacos de Arrachera Premium</h3>
+          <p>
+            Tortillas recién hechas con jugosa arrachera marinada, cebolla asada, guacamole rústico
+            y salsa tatemada. El favorito de nuestros comensales.
+          </p>
+          <span class="price">$129</span>
+        </div>
+
+        <!-- PLATILLO 2 -->
+        <div class="menu-item">
+          <img src="Costillas.png" alt="Platillo destacado 2" />
+          <h3>Costilla al Horno</h3>
+          <p>Marinada lentamente y servida con papas rústicas.</p>
+          <span class="price">$219</span>
+        </div>
+
+        <!-- PLATILLO 3 -->
+        <div class="menu-item">
+          <img src="Limonada.png" alt="Platillo destacado 3" />
+          <h3>Limonada Artesanal de Hierbabuena</h3>
+          <p>
+            Refrescante mezcla de limón recién exprimido con hojas frescas de hierbabuena y un
+            toque ligero de miel natural. Preparada al momento para ofrecer un sabor vibrante.
+          </p>
+          <span class="price">$135</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================
+         SECCIÓN HISTORIA DEL RESTAURANTE
+         ============================================ -->
+    <section class="historia">
+      <img src="Historia.png" alt="Historia del restaurante"
+        style="width:50%; border-radius:var(--radius); margin-bottom:15px;">
+      <h2>Nuestra Historia</h2>
+
+      <p>
+        Restaurante Rústico nació como un proyecto familiar dedicado a preservar los sabores auténticos
+        de la cocina mexicana tradicional.
+      </p>
+
+      <p>
+        Con el tiempo, el compromiso con la calidad y el cariño de nuestros clientes nos permitió
+        consolidarnos como un referente local.
+      </p>
+    </section>
+
+    <!-- ============================================
+         SECCIÓN MISIÓN
+         ============================================ -->
+    <section class="mision">
+      <img src="Mision.png" alt="Nuestra misión"
+        style="width:50%; border-radius:var(--radius); margin-bottom:15px;">
+      <h2>Misión</h2>
+
+      <p>
+        Ofrecer una experiencia culinaria única mediante platillos preparados con ingredientes frescos
+        y de calidad, manteniendo la esencia de la cocina mexicana tradicional.
+      </p>
+    </section>
+
+    <!-- ============================================
+         SECCIÓN VISIÓN
+         ============================================ -->
+    <section class="vision">
+      <img src="Vision.png" alt="Nuestra visión"
+        style="width:50%; border-radius:var(--radius); margin-bottom:15px;">
+      <h2>Visión</h2>
+
+      <p>
+        Ser reconocidos como uno de los restaurantes tradicionales más destacados de la región y
+        distinguidos por nuestro ambiente familiar y hospitalidad.
+      </p>
+    </section>
+
+    <!-- ============================================
+         SECCIÓN VALORES
+         ============================================ -->
+<section class="valores">
+  <img src="Valores.png" alt="Nuestros valores"
+    style="width:50%; border-radius:var(--radius); margin-bottom:15px;">
+
+  <h2>Valores</h2>
+  <ul>
+    <li>✔ Respeto por la tradición gastronómica</li>
+    <li>✔ Calidad en cada preparación</li>
+    <li>✔ Servicio cercano y amable</li>
+    <li>✔ Honestidad y transparencia</li>
+    <li>✔ Pasión por la cocina mexicana</li>
+  </ul>
+</section>
+
+<!-- ============================================
+     SECCIÓN CONCEPTO
+     ============================================ -->
+<section class="concepto">
+  <img src="Interior.png" alt="Concepto del restaurante"
+    style="width:50%; border-radius:var(--radius); margin-bottom:15px;">
+  <h2>Concepto del Restaurante</h2>
+
+  <p>
+    Combinamos la cocina mexicana tradicional con elementos modernos que resaltan texturas y sabores.
+    Buscamos crear una experiencia que conecte con los sentidos y la memoria.
+  </p>
+</section>
+
+<!-- ============================================
+     SECCIÓN CALIDAD
+     ============================================ -->
+<section class="calidad">
+  <img src="Calidad.png" alt="Compromiso con la calidad"
+    style="width:50%; border-radius:var(--radius); margin-bottom:15px;">
+  <h2>Compromiso con la Calidad</h2>
+
+  <p>
+    Seleccionamos ingredientes frescos diariamente y trabajamos con productores locales para asegurar
+    la autenticidad de cada platillo.
+  </p>
+</section>
+
+<!-- ============================================
+     SECCIÓN IDENTIDAD Y ESTILO
+     ============================================ -->
+<section class="identidad">
+  <img src="Decoración.png" alt="Identidad y estilo"
+    style="width:50%; border-radius:var(--radius); margin-bottom:15px;">
+  <h2>Identidad y Estilo</h2>
+
+  <p>
+    Nuestro espacio está inspirado en cocinas mexicanas antiguas con tonos cálidos, madera y elementos
+    artesanales que generan un ambiente acogedor.
+  </p>
+</section>
+
+  </main>
+
+  <!-- ============================================
+       PIE DE PÁGINA
+       ============================================ -->
+  <footer>
+    <p>Todos los derechos reservados | Restaurante Rústico | Rebeca Acevedo</p>
+  </footer>
+
+</body>
+</html>
